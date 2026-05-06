@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_rounded"
+            android:orientation="vertical"
+            android:padding="32dp"
+            android:gravity="center_horizontal"
+            android:elevation="8dp"
+            android:layout_marginBottom="32dp">
+
+            <ImageView
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:src="@drawable/foto_profil"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Muhammad Alfi Gunawan"
+                android:textAlignment="center"
+                style="@style/StyleTeksJudul" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NIM: 2410817110009"
+                style="@style/StyleTeksDeskripsi" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Program Studi: Teknologi Informasi"
+                style="@style/StyleTeksDeskripsi"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Seorang mahasiswa yang memiliki minat pada bidang E-Sport serta Sport."
+                android:textAlignment="center"
+                android:textSize="18sp"
+                style="@style/StyleTeksDeskripsi" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
